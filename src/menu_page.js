@@ -4,7 +4,7 @@ export default function() {
     menu_title.textContent = "Menu"
 
     const menu_description = document.createElement("p")
-    menu_description.textContent = "This is our menu"
+    menu_description.textContent = "Explore our diverse menu, thoughtfully crafted to satisfy every palate."
 
     const container = document.createElement("div")
     container.classList.add("menu-page")
